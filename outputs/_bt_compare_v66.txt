@@ -1,0 +1,30 @@
+﻿python : C:\Users\hakun\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packag
+es\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.3) or 
+chardet (7.2.0)/charset_normalizer (3.4.6) doesn't match a supported version!
+所在位置 行:1 字符: 88
++ ... =[System.Text.Encoding]::UTF8; python _bt_compare_v66.py 2>&1 | Out-F ...
++                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\hakun\...ported version! 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+# 🔬 v6.6 推荐组 vs 过滤组 — 过去 6 个月 5 时点 × 10 股 7 日实际收益对比
+
+**RR 推荐阈值**：≥ 1.0 （v6.6 默认）· 股票池：NVDA, AVGO, PLTR, AAPL, MSFT, GOOGL, AMD, ARM, SMCI, TSLA
+
+| 时间点 | 宏观 | 推荐组(RR≥1) 实际 7日收 | 过滤组(RR<1) 实际 7日收 | 区分度 |
+|---|:---:|:---:|:---:|:---|
+| **2025-11-04** | ✅放行 `+0.06` | -0.20% (3只) | -9.73% (7只) | ✅ 推荐组完胜 (+9.53%) |
+| **2025-12-09** | ✅放行 `+0.02` | -9.78% (8只) | +5.35% (2只) | ❌ 推荐组反输 (-15.13%) |
+| **2026-01-13** | ✅放行 `+0.24` | +1.05% (6只) | +1.93% (4只) | ⚠️ 区分度弱 (-0.88%) |
+| **2026-02-24** | 🛑禁买 `-0.06` | +1.62% (7只) | -2.51% (3只) | 🛑 宏观禁买（全屏蔽） |
+| **2026-04-07** | 🛑禁买 `-0.14` | +13.65% (4只) | +12.32% (6只) | 🛑 宏观禁买（全屏蔽） |
+
+## 📋 各时点入选明细
+
+- **2025-11-04**：推荐=AAPL、MSFT、GOOGL | 过滤=NVDA、AVGO、PLTR、AMD、ARM、SMCI、TSLA
+- **2025-12-09**：推荐=NVDA、AVGO、AAPL、MSFT、GOOGL、AMD、ARM、SMCI | 过滤=PLTR、TSLA
+- **2026-01-13**：推荐=NVDA、AVGO、MSFT、GOOGL、ARM、SMCI | 过滤=PLTR、AAPL、AMD、TSLA
+- **2026-02-24**：推荐=NVDA、AVGO、PLTR、MSFT、GOOGL、ARM、TSLA | 过滤=AAPL、AMD、SMCI
+- **2026-04-07**：推荐=AAPL、MSFT、AMD、TSLA | 过滤=NVDA、AVGO、PLTR、GOOGL、ARM、SMCI

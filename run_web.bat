@@ -1,0 +1,12 @@
+@echo off
+chcp 65001 >nul
+cd /d "%~dp0"
+echo =========================================
+echo  ??AI???????? - ???
+echo =========================================
+echo.
+echo ???? Streamlit ????...
+echo ???????? http://localhost:8501
+echo.
+python -m streamlit run streamlit_app.py
+pause
