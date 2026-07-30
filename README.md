@@ -33,6 +33,9 @@ It combines four independent engines into a single, explainable score:
 Everything runs locally — no paid data feeds required. Results are viewable in a rich **Streamlit web dashboard** or exported to CSV.
 
 > ⚠️ **Disclaimer:** AlphaScope is a research & educational tool. It does **not** constitute financial advice. Markets are risky; always do your own due diligence.
+>
+> <img width="1899" height="868" alt="image" src="https://github.com/user-attachments/assets/fe5a8397-add5-441b-a5a0-bd5d63470277" />
+
 
 ---
 
